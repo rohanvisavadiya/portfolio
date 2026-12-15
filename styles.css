@@ -425,6 +425,40 @@ h3 {
   margin-top: 22px;
 }
 
+/* graphic design */
+
+.poster-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 20px;
+}
+
+.poster-card {
+  background: var(--surface);
+  border: 1px solid var(--surface1);
+  border-radius: 12px;
+  overflow: hidden;
+  margin: 0;
+}
+
+.poster-card img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.poster-card figcaption {
+  padding: 14px 16px;
+  color: var(--subtext);
+  font-size: 0.85rem;
+  line-height: 1.55;
+}
+
+.poster-card:hover {
+  border-color: var(--accent);
+  transition: border-color 0.2s;
+}
+
 /* experience */
 
 .experience-timeline {
@@ -640,6 +674,35 @@ h3 {
   font-size: 0.85rem;
 }
 
+
+/* about */
+
+.about-card {
+  background: var(--surface);
+  border: 1px solid var(--surface1);
+  border-left: 3px solid var(--accent);
+  border-radius: 12px;
+  padding: 28px 30px;
+}
+
+.about-card p {
+  color: var(--subtext);
+  font-size: 0.95rem;
+  line-height: 1.75;
+  margin-bottom: 14px;
+  max-width: 68ch;
+}
+
+.about-card p:last-child {
+  margin-bottom: 0;
+}
+
+.about-card .about-lead {
+  color: var(--text);
+  font-size: 1.02rem;
+  line-height: 1.7;
+}
+
 /* mobile */
 
 @media (max-width: 600px) {
@@ -666,6 +729,10 @@ h3 {
   .header-content {
     grid-template-columns: 1fr;
     gap: 28px;
+  }
+
+  .about-card {
+    padding: 22px 20px;
   }
 
   h1 {
